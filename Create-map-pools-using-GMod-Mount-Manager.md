@@ -1,3 +1,6 @@
+Steam Guide version: https://steamcommunity.com/sharedfiles/filedetails/?id=2241369826
+
+
 # What is a map pool?
 
 A map pool is the submenu on the maps screen that groups multiple maps that belong together. It's much more convenient than having all the maps in the "Other" category. When combined with thumbnails it can also give a good guidance for in which order the maps are to be played if it's a campaign. Garrys Mod has hard-coded map pools for some of the compatible games (Like Half-Life 2) as you can see here:
